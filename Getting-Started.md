@@ -12,3 +12,9 @@ When you are inside a SVN repository and right click to a file you will see two 
 
 * Copy SVN URL with REV: This will do the same as the above, but adds the revision number to the link. This link will always point to this version of the file. Please keep in mind that there is not only one standard how the revision needs to be encoded in the link. 
 This tool will add `?p=[REVISION NUMBER]`
+
+## Error messages explained
+
+* Item is not under version control - please add and commit your changes: The Item was never added to the svn. Add and commit the item. Then try again.
+
+* Item is scheduled for addition - please commit your changes: You have made changes to the file and didn't commit them. After you committed your changes try again.
