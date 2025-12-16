@@ -11,7 +11,7 @@
 
 ## Use
 
-![Preview](https://github.com/clFaster/SVNPathCopy/blob/master/Documentation/SVNPathCopyExtension.PNG?raw=true)
+<img width="365" height="310" alt="grafik" src="https://github.com/user-attachments/assets/3678ef48-d7fc-41dc-ab55-5d2452491a35" />
 
 Inside an SVN working copy, right-click a file or folder and pick:
 
