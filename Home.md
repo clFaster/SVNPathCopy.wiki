@@ -1,10 +1,8 @@
+<img src="https://github.com/user-attachments/assets/e6fc6602-411b-4502-8189-a2065b2b9c72" alt="SVN Path Copy Logo" width="72" height="72" style="border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.12);background:#fff;padding:6px;"/>
 <div style="display:flex;align-items:center;gap:16px;">
-	<img src="https://github.com/user-attachments/assets/e6fc6602-411b-4502-8189-a2065b2b9c72" alt="SVN Path Copy Logo" width="72" height="72" style="border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.12);background:#fff;padding:6px;"/>
-	<div>
-		<h1 style="margin:0;font-size:1.6em;">SVN Path Copy</h1>
-		<p style="margin:2px 0 0 0;color:#aaa;">A Windows Explorer context menu extension that copies Subversion file and folder URLs instantly, optionally pinned to the last-change revision.</p>
-	</div>
-</div>
+
+# SVN Path Copy
+A Windows Explorer context menu extension that copies Subversion file and folder URLs instantly, optionally pinned to the last-change revision.
 
 ### Why use it?
 
