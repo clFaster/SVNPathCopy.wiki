@@ -1,11 +1,22 @@
-## What is SVN Path Copy?
+## SVN Path Copy
 
-It's an extension for the Windows Context Menu that adds an option to copy the URL of a SVN file with or without the revision number ("Copy SVN URL with REV" and "Copy SVN URL").
+SVN Path Copy is a Windows Explorer context menu extension that lets you copy Subversion file and folder URLs instantly, with or without the last-change revision appended.
 
+### Why use it?
 
-## What Problem does SVN Path Copy Solve?
+- Stay consistent: copy the exact repository path without typing or guessing.
+- Capture history: add the revision (`?p=<rev>`) so links always point to the version you reviewed.
+- Reduce friction: right-click, copy, paste—no command-line needed.
 
-When you work with a SVN repository and need to document the state of a file you will need a link to a certain revision of it. You can check the revision of a file with the commandline or the file properties, but it's repetitive work to generate the urls to certain files with the revision manually.
+### Quick start
 
-The idea for this tool came from my colleague Heinz. It makes it very easy to keep the svn links in the documentation up to date.
+1. Install from the [latest release](https://github.com/clFaster/SVNPathCopy/releases).
+2. Right-click any file or folder inside an SVN working copy.
+3. Choose **Copy SVN URL** (latest) or **Copy SVN URL with REV** (pinned to revision).
+
+### Learn more
+
+- Installation and usage: [Getting Started](Getting-Started)
+- Configure or troubleshoot: [Configuration tips](Getting-Started#configuration) and [Troubleshooting](Getting-Started#troubleshooting)
+- Build or contribute: see the main repo [README](https://github.com/clFaster/SVNPathCopy#readme)
 

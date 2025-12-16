@@ -1,1 +1,5 @@
-Sidebar
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Releases](https://github.com/clFaster/SVNPathCopy/releases)
+- [Source Code](https://github.com/clFaster/SVNPathCopy)
+- [Report an Issue](https://github.com/clFaster/SVNPathCopy/issues)

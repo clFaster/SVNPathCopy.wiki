@@ -1,1 +1,1 @@
-Footer
+SVN Path Copy • GPL-3.0 • Need help? Open an issue on GitHub.

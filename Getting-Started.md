@@ -1,25 +1,49 @@
-## Install SVN Path Copy
+## Install
 
-To Install SVN Path Copy download the [latest Release](https://github.com/clFaster/SVNPathCopy/releases). Unpack the ZIP somewhere on your computer and open "setup.exe". The Setup Wizard will guide you through the process. After the Installation you will need to restart your computer to enable SVN Path Copy.
+1. Download the [latest release](https://github.com/clFaster/SVNPathCopy/releases).
+2. Run `SVNPathCopy-*.msi`. The wizard will register the shell extension.
+3. Depending on your Windows version you might need to restart Windows Explorer (or reboot) so the new context menu items appear.
 
-## Use SVN Path Copy
+### Requirements
+
+- Windows 10/11 (64-bit)
+- .NET 10 Runtime
+
+## Use
 
 ![Preview](https://github.com/clFaster/SVNPathCopy/blob/master/Documentation/SVNPathCopyExtension.PNG?raw=true)
 
-When you are inside a SVN repository and right click to a file you will see two new options:
+Inside an SVN working copy, right-click a file or folder and pick:
 
-* Copy SVN URL: This will copy the SVN-URL of the file to the clipboard. You can insert it then whereever you want. This Link will always point to the newest version of the file.
+- **Copy SVN URL**: copies the repository URL pointing to the latest revision.
+- **Copy SVN URL with REV**: copies the URL with `?p=<last-change-rev>` so it always points to that specific version.
 
-* Copy SVN URL with REV: This will do the same as the above, but adds the revision number to the link. This link will always point to this version of the file. Please keep in mind that there is not only one standard how the revision needs to be encoded in the link. 
+Tip: the revision used is the last change revision of the selected item.
 
-This tool will add `?p=[LAST REVISION NUMBER]`
+## Configuration
 
-## Behaviour of the Tool
+Open the **SVN Path Copy Configuration** app (Start Menu) to:
 
-The Revision number that gets copied is always the "Last Change Revision"!
+- Enable/disable the shell extension.
+- Show or hide the two menu entries.
+- Choose the URL encoding style for revisions.
 
-## Error messages explained
+Settings are stored under `HKEY_CURRENT_USER\SOFTWARE\SVNPathCopy`.
 
-* Item is not under version control - please add and commit your changes: The Item was never added to the svn. Add and commit the item. Then try again.
+## Troubleshooting
 
-* Item is scheduled for addition - please commit your changes: You have made changes to the file and didn't commit them. After you committed your changes try again.
+- Context menu does not show up: ensure you are inside an SVN working copy, then restart Explorer. Verify the extension is enabled in the Configuration app.
+- Item is not under version control: add the item to SVN and commit once. Then copy again.
+- Item is scheduled for addition: commit your pending addition so the item has a revision, then copy again.
+
+## Build from source
+
+Prereqs: .NET 10 SDK, .NET Framework 4.8 Developer Pack, WiX Toolset 6.x (for the installer).
+
+```powershell
+dotnet restore SVNPathCopy.slnx
+dotnet build SVNPathCopy.slnx
+dotnet test SVNPathCopy.slnx
+# Installer
+dotnet build src/SVNPathCopy.Installer/SVNPathCopy.Installer.wixproj
+```
