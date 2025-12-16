@@ -1,4 +1,4 @@
-## SVN Path Copy
+## SVN Path Copy <img src="[docs/SVNPathCopy-Icon.png](https://github.com/user-attachments/assets/e6fc6602-411b-4502-8189-a2065b2b9c72)" alt="StatusSwift Logo" width="30" height="30" style="vertical-align: middle;"/>
 
 SVN Path Copy is a Windows Explorer context menu extension that lets you copy Subversion file and folder URLs instantly, with or without the last-change revision appended.
 
