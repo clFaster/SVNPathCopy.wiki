@@ -22,6 +22,8 @@ Tip: the revision used is the last change revision of the selected item.
 
 ## Configuration
 
+<img width="486" height="593" alt="grafik" src="https://github.com/user-attachments/assets/c4c07c53-1d81-442b-a833-172efd82018c" />
+
 Open the **SVN Path Copy Configuration** app (Start Menu) to:
 
 - Enable/disable the shell extension.
